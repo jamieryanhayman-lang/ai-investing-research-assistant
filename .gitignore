@@ -1,0 +1,19 @@
+# Ignore EVERYTHING by default. Only the files listed below (starting with "!") are allowed on GitHub.
+# This protects API keys, ledgers, old tests, generated briefings and anything new by accident.
+*
+
+# Allowed: the project files
+!.gitignore
+!README.md
+!requirements.txt
+!briefing.py
+!news_filter.py
+!briefing_format.py
+!briefing_replay.py
+!filter_replay.py
+
+# Allowed: the example files (they contain no real data)
+!api_keys.example.py
+!portfolio_config.example.py
+!relationships.example.py
+!transactions.example.csv

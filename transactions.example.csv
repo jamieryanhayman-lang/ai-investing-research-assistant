@@ -1,0 +1,6 @@
+date,ticker,action,quantity,price
+2025-01-15,AAPL,buy,2,185.00
+2025-02-03,MSFT,buy,1,410.00
+2025-03-10,JNJ,buy,3,155.50
+2025-04-22,AAPL,sell,1,192.00
+2025-05-30,MSFT,dividend,1,0.83
